@@ -48,6 +48,21 @@ const title=document.getElementById('title');let d=0;[["FIT","g1"],["NATION","g1
 (function(){const n=new Date(),h=n.getHours()+n.getMinutes()/60;const day=h<2.5?(n.getDay()+6)%7:n.getDay();const open=day!==5&&(h>=5.5||h<2.5);document.getElementById('liveTxt').textContent=open?"We're OPEN now":(day===5?"Closed today (Friday)":"Closed right now");if(!open)document.getElementById('livePill').classList.add('off')})();
 document.querySelectorAll('.zone img, #mImg').forEach(i=>i.addEventListener('error',()=>{i.style.visibility='hidden'}));
 const modal=document.getElementById('modal'),box=document.getElementById('box');document.querySelectorAll('.zone').forEach(z=>z.addEventListener('click',()=>{box.style.setProperty('--mc',getComputedStyle(z).getPropertyValue('--c'));const img=document.getElementById('mImg');img.style.visibility='visible';img.src=z.dataset.img;img.alt=z.dataset.title;document.getElementById('mTitle').innerHTML=z.dataset.title;document.getElementById('mDesc').innerHTML=z.dataset.desc;document.getElementById('mList').innerHTML=z.dataset.points.split('|').map(p=>'<li>✔ '+p+'</li>').join('');modal.classList.add('show');document.body.style.overflow='hidden'}));const closeM=()=>{modal.classList.remove('show');document.body.style.overflow=''};document.getElementById('close').onclick=closeM;modal.addEventListener('click',e=>{if(e.target===modal)closeM()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
-</script>
+    const isEn = this.innerText === 'English';
+    this.innerText = isEn ? 'اردو' : 'English';
+
+    const translations = {
+        "FIT NATION GYM, TARNOL": "فٹ نیشن جم، ترنول",
+        "Call Now": "ابھی کال کریں",
+        "WhatsApp": "واٹس ایپ"
+    };
+
+    document.querySelectorAll('*').forEach(el => {
+        const text = el.innerText.trim();
+        if (translations[text]) {
+            el.innerText = translations[text];
+        }
+    });
+});
 </body>
 </html>
