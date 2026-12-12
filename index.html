@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fit Nation Gym, Tarnol</title>
+<title>Fit Nation Gym, Tarnol | Ladies &amp; Gents Gym in Islamabad</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Poppins:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#070914;--green:#39ff14;--orange:#ff6a00;--cyan:#00e5ff;--pink:#ff3df2;--red:#ff2d55;--text:#f2f6ff;--muted:#a9b4d3}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -15,57 +15,785 @@ body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;
 body::before{width:440px;height:440px;background:var(--pink);top:30%;left:-180px}
 body::after{width:480px;height:480px;background:var(--cyan);bottom:-180px;right:-160px}
 .wrap{max-width:1200px;margin:0 auto;padding:14px}
-.hero{position:relative;overflow:hidden;border-radius:28px;padding:44px 24px 34px;text-align:center;border:2px solid transparent;background:linear-gradient(180deg,rgba(7,9,20,.55),rgba(7,9,20,.9)) padding-box,linear-gradient(120deg,rgba(255,106,0,.35),rgba(0,229,255,.3)) padding-box,url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1600&q=70") center/cover padding-box,linear-gradient(120deg,var(--green),var(--cyan),var(--orange),var(--pink),var(--green)) border-box;background-size:auto,auto,cover,300% 100%;animation:flow 7s linear infinite;box-shadow:0 0 44px rgba(57,255,20,.2)}
+
+/* ---------- HERO BANNER ---------- */
+.hero{
+  position:relative;overflow:hidden;border-radius:28px;padding:44px 24px 34px;text-align:center;border:2px solid transparent;
+  /* REPLACE WITH YOUR GYM PHOTO URL (banner background) */
+  background:
+    linear-gradient(180deg,rgba(7,9,20,.55),rgba(7,9,20,.9)) padding-box,
+    linear-gradient(120deg,rgba(255,106,0,.35),rgba(0,229,255,.3)) padding-box,
+    url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1600&q=70") center/cover padding-box,
+    linear-gradient(120deg,var(--green),var(--cyan),var(--orange),var(--pink),var(--green)) border-box;
+  background-size:auto,auto,cover,300% 100%;animation:flow 7s linear infinite;
+  box-shadow:0 0 44px rgba(57,255,20,.2);
+}
 @keyframes flow{to{background-position:0 0,0 0,center,300% 0}}
-.sh{position:absolute;border:3px solid;opacity:.55}.a1{width:84px;height:84px;border-color:var(--orange);top:-28px;left:5%;border-radius:18px;transform:rotate(22deg)}.a2{width:56px;height:56px;border-color:var(--cyan);bottom:16px;left:12%;border-radius:50%}.a3{width:110px;height:110px;border-color:var(--green);top:-38px;right:7%;border-radius:50%}.a4{width:64px;height:64px;border-color:var(--pink);bottom:12px;right:11%;border-radius:14px;transform:rotate(45deg)}
-.live-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:600;background:rgba(0,0,0,.5);border:1px solid var(--green);color:var(--green)}.live-pill.off{border-color:var(--red);color:#ff7a92}.dot{width:9px;height:9px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor;animation:blink 1.4s infinite}@keyframes blink{50%{opacity:.25}}
-h1{font:900 clamp(2rem,7vw,4.6rem)/1.02 'Montserrat',sans-serif;margin:14px 0 10px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 .26em;text-shadow:0 0 40px rgba(57,255,20,.35)}.w{display:inline-flex;overflow:hidden;padding-bottom:.06em}.c{display:inline-block;opacity:0;transform:translateY(110%) rotate(8deg);animation:up .7s cubic-bezier(.2,.9,.3,1.2) forwards;background:linear-gradient(180deg,#fff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.g1 .c{background:linear-gradient(180deg,var(--green),#b6ff00);-webkit-background-clip:text;background-clip:text}.g2 .c{background:linear-gradient(180deg,#ffd000,var(--orange));-webkit-background-clip:text;background-clip:text}@keyframes up{to{opacity:1;transform:none}}.tag{font-size:clamp(.95rem,2.4vw,1.25rem);font-weight:500;opacity:0;animation:fade 1s 1.4s forwards}.tag b{color:var(--orange)}.hero-btns{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;opacity:0;animation:fade 1s 1.8s forwards}@keyframes fade{to{opacity:1}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:16px;border:0;cursor:pointer;font:800 .92rem 'Montserrat',sans-serif;color:#05060f;text-decoration:none;transition:transform .25s,filter .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px) scale(1.04);filter:brightness(1.1)}.btn.call{background:linear-gradient(90deg,var(--orange),#ffd000);box-shadow:0 0 20px rgba(255,106,0,.55)}.btn.wa{background:linear-gradient(90deg,#25d366,var(--green));box-shadow:0 0 20px rgba(57,255,20,.5)}.btn.block{width:100%;margin-bottom:9px}
-.main{display:grid;grid-template-columns:1.75fr 1fr;gap:16px;margin-top:16px;align-items:start}.sec-title{font:900 1.25rem 'Montserrat';margin:2px 4px 12px;display:flex;align-items:center;gap:10px}.sec-title i{width:10px;height:26px;border-radius:6px;background:linear-gradient(var(--green),var(--cyan));box-shadow:0 0 12px var(--green)}.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.zone{position:relative;border-radius:22px;overflow:hidden;cursor:pointer;text-align:left;color:inherit;font:inherit;padding:0;background:#10142b;border:2px solid var(--c);box-shadow:0 0 16px color-mix(in srgb,var(--c) 40%,transparent);transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column}.zone:hover,.zone:focus-visible{transform:translateY(-7px) rotate(-.6deg);box-shadow:0 0 34px var(--c);outline:0}.zone .im{height:128px;overflow:hidden;background:linear-gradient(135deg,var(--c),#1a0b3a)}.zone img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.zone:hover img{transform:scale(1.14)}.zone .bd{padding:12px 14px 14px;flex:1}.zone h3{font:800 .98rem 'Montserrat';color:var(--c);margin-bottom:5px}.zone p{font-size:.8rem;color:var(--muted);line-height:1.45}.zone .more{display:inline-block;margin-top:8px;font:700 .75rem 'Montserrat';padding:4px 12px;border-radius:999px;background:var(--c);color:#05060f}.z1{--c:var(--green)}.z2{--c:var(--orange)}.z3{--c:var(--cyan)}.z4{--c:var(--pink)}.z5{--c:#ffd000}.z6{--c:#8a7dff}
-.side{display:grid;gap:14px}.card{background:rgba(255,255,255,.06);backdrop-filter:blur(10px);border-radius:22px;padding:16px;border:1.5px solid var(--c);box-shadow:0 0 16px color-mix(in srgb,var(--c) 40%,transparent);transition:transform .3s,box-shadow .3s}.card:hover{transform:translateY(-4px);box-shadow:0 0 30px var(--c)}.card h2{font:800 1.02rem 'Montserrat';display:flex;align-items:center;gap:10px;margin-bottom:10px}.ico{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--c);color:#05060f;box-shadow:0 0 12px var(--c)}.t{--c:var(--orange)}.l{--c:var(--cyan)}.o{--c:var(--green)}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06);margin-bottom:8px;font-size:.86rem}.row small{display:block;color:var(--muted);font-size:.74rem;margin-top:2px}.badge{padding:4px 12px;border-radius:999px;font:800 .72rem 'Montserrat';white-space:nowrap}.open{background:rgba(57,255,20,.15);color:var(--green);border:1px solid var(--green);box-shadow:0 0 12px rgba(57,255,20,.5)}.closed{background:rgba(255,45,85,.2);color:#ff7a92;border:1px solid var(--red);box-shadow:0 0 18px var(--red);animation:pulse 1.6s infinite}@keyframes pulse{50%{box-shadow:0 0 32px var(--red)}}.addr{font-size:.86rem;line-height:1.55;display:flex;gap:12px;align-items:center}.pin{font-size:2.3rem;filter:drop-shadow(0 0 12px var(--cyan));animation:bob 1.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-7px)}}.owner{display:flex;align-items:center;gap:12px;margin-bottom:12px}.av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:900 1.4rem 'Montserrat';color:#05060f;background:linear-gradient(135deg,var(--green),var(--cyan));box-shadow:0 0 18px var(--green)}.owner b{font:800 1.1rem 'Montserrat'}.owner span{display:block;font-size:.78rem;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:.75rem;padding:18px 0 80px}.bar{display:none}
-.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:14px;background:rgba(3,5,14,.84);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:.3s}.modal.show{opacity:1;visibility:visible}.box{width:min(760px,100%);max-height:92vh;overflow:auto;border-radius:26px;position:relative;border:3px solid transparent;background:linear-gradient(#0a0f26,#0a0f26) padding-box,linear-gradient(120deg,var(--mc,var(--green)),var(--cyan),var(--orange)) border-box;box-shadow:0 0 60px color-mix(in srgb,var(--mc,var(--green)) 50%,transparent);transform:scale(.88) translateY(20px);transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}.modal.show .box{transform:none}.box>img{width:100%;height:min(300px,38vh);object-fit:cover;display:block;border-radius:22px 22px 0 0;background:linear-gradient(135deg,var(--mc),#1a0b3a)}.mb{padding:16px 20px 20px}.mb h3{font:900 1.5rem 'Montserrat';color:var(--mc)}.mb p{color:var(--muted);margin:6px 0 12px;line-height:1.55;font-size:.92rem}.mb ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}.mb li{font-size:.84rem;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.07);border-left:3px solid var(--mc)}.mb .acts{display:flex;gap:10px;flex-wrap:wrap}.x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;cursor:pointer;background:var(--orange);color:#05060f;font-weight:900;font-size:1.05rem;transition:.2s;z-index:2}.x:hover{transform:scale(1.15) rotate(90deg);box-shadow:0 0 18px #fff}
-@media(max-width:960px){.main{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}.o{grid-column:1/-1}}@media(max-width:620px){.zones{grid-template-columns:1fr 1fr;gap:10px}.zone .im{height:100px}.zone p{font-size:.74rem}.side{grid-template-columns:1fr}.mb ul{grid-template-columns:1fr}.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:8px 10px;background:rgba(7,9,20,.92);backdrop-filter:blur(10px);border-top:1px solid var(--green)}.bar .btn{flex:1;padding:11px}}@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+.sh{position:absolute;border:3px solid;opacity:.55}
+.a1{width:84px;height:84px;border-color:var(--orange);top:-28px;left:5%;border-radius:18px;transform:rotate(22deg)}
+.a2{width:56px;height:56px;border-color:var(--cyan);bottom:16px;left:12%;border-radius:50%}
+.a3{width:110px;height:110px;border-color:var(--green);top:-38px;right:7%;border-radius:50%}
+.a4{width:64px;height:64px;border-color:var(--pink);bottom:12px;right:11%;border-radius:14px;transform:rotate(45deg)}
+.live-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:600;background:rgba(0,0,0,.5);border:1px solid var(--green);color:var(--green)}
+.live-pill.off{border-color:var(--red);color:#ff7a92}
+.dot{width:9px;height:9px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+h1{font:900 clamp(2rem,7vw,4.6rem)/1.02 'Montserrat',sans-serif;margin:14px 0 10px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 .26em;text-shadow:0 0 40px rgba(57,255,20,.35)}
+.w{display:inline-flex;overflow:hidden;padding-bottom:.06em}
+.c{display:inline-block;opacity:0;transform:translateY(110%) rotate(8deg);animation:up .7s cubic-bezier(.2,.9,.3,1.2) forwards;
+  background:linear-gradient(180deg,#fff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.g1 .c{background:linear-gradient(180deg,var(--green),#b6ff00);-webkit-background-clip:text;background-clip:text}
+.g2 .c{background:linear-gradient(180deg,#ffd000,var(--orange));-webkit-background-clip:text;background-clip:text}
+@keyframes up{to{opacity:1;transform:none}}
+.tag{font-size:clamp(.95rem,2.4vw,1.25rem);font-weight:500;opacity:0;animation:fade 1s 1.4s forwards}
+.tag b{color:var(--orange)}
+.hero-btns{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;opacity:0;animation:fade 1s 1.8s forwards}
+@keyframes fade{to{opacity:1}}
+
+/* ---------- BUTTONS ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:16px;border:0;cursor:pointer;
+  font:800 .92rem 'Montserrat',sans-serif;color:#05060f;text-decoration:none;transition:transform .25s,filter .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px) scale(1.04);filter:brightness(1.1)}
+.btn.call{background:linear-gradient(90deg,var(--orange),#ffd000);box-shadow:0 0 20px rgba(255,106,0,.55)}
+.btn.wa{background:linear-gradient(90deg,#25d366,var(--green));box-shadow:0 0 20px rgba(57,255,20,.5)}
+.btn.block{width:100%;margin-bottom:9px}
+
+/* ---------- MAIN GRID ---------- */
+.main{display:grid;grid-template-columns:1.75fr 1fr;gap:16px;margin-top:16px;align-items:start}
+.sec-title{font:900 1.25rem 'Montserrat';margin:2px 4px 12px;display:flex;align-items:center;gap:10px}
+.sec-title i{width:10px;height:26px;border-radius:6px;background:linear-gradient(var(--green),var(--cyan));box-shadow:0 0 12px var(--green)}
+.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.zone{
+  position:relative;border-radius:22px;overflow:hidden;cursor:pointer;text-align:left;color:inherit;font:inherit;padding:0;
+  background:#10142b;border:2px solid var(--c);box-shadow:0 0 16px color-mix(in srgb,var(--c) 40%,transparent);
+  transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column;
+}
+.zone:hover,.zone:focus-visible{transform:translateY(-7px) rotate(-.6deg);box-shadow:0 0 34px var(--c);outline:0}
+.zone .im{position:relative;height:128px;overflow:hidden;background:linear-gradient(135deg,var(--c),#1a0b3a)}
+.zone img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.em{display:none;position:absolute;inset:0;display:grid;place-items:center;font-size:2.8rem;filter:drop-shadow(0 0 14px #fff8)}
+.zone:hover img{transform:scale(1.14)}
+.zone .bd{padding:12px 14px 14px;flex:1}
+.zone h3{font:800 .98rem 'Montserrat';color:var(--c);margin-bottom:5px}
+.zone p{font-size:.8rem;color:var(--muted);line-height:1.45}
+.zone .more{display:inline-block;margin-top:8px;font:700 .75rem 'Montserrat';padding:4px 12px;border-radius:999px;background:var(--c);color:#05060f}
+.z1{--c:var(--green)}.z2{--c:var(--orange)}.z3{--c:var(--cyan)}.z4{--c:var(--pink)}.z5{--c:#ffd000}.z6{--c:#8a7dff}
+
+/* ---------- SIDEBAR CARDS ---------- */
+.side{display:grid;gap:14px}
+.card{background:rgba(255,255,255,.06);backdrop-filter:blur(10px);border-radius:22px;padding:16px;border:1.5px solid var(--c);
+  box-shadow:0 0 16px color-mix(in srgb,var(--c) 40%,transparent);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 30px var(--c)}
+.card h2{font:800 1.02rem 'Montserrat';display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ico{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--c);color:#05060f;box-shadow:0 0 12px var(--c)}
+.t{--c:var(--orange)}.l{--c:var(--cyan)}.o{--c:var(--green)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06);margin-bottom:8px;font-size:.86rem}
+.row small{display:block;color:var(--muted);font-size:.74rem;margin-top:2px}
+.badge{padding:4px 12px;border-radius:999px;font:800 .72rem 'Montserrat';white-space:nowrap}
+.open{background:rgba(57,255,20,.15);color:var(--green);border:1px solid var(--green);box-shadow:0 0 12px rgba(57,255,20,.5)}
+.closed{background:rgba(255,45,85,.2);color:#ff7a92;border:1px solid var(--red);box-shadow:0 0 18px var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 32px var(--red)}}
+.addr{font-size:.86rem;line-height:1.55;display:flex;gap:12px;align-items:center}
+.pin{font-size:2.3rem;filter:drop-shadow(0 0 12px var(--cyan));animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.owner{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:900 1.4rem 'Montserrat';color:#05060f;background:linear-gradient(135deg,var(--green),var(--cyan));box-shadow:0 0 18px var(--green)}
+.owner b{font:800 1.1rem 'Montserrat'}
+.owner span{display:block;font-size:.78rem;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.75rem;padding:18px 0 80px}
+
+.maplink{color:inherit;text-decoration:none;cursor:pointer;border-radius:14px;transition:background .25s}
+.maplink:hover{background:rgba(0,229,255,.12)}
+.btn.maps{background:linear-gradient(90deg,var(--cyan),#6aa8ff);box-shadow:0 0 18px rgba(0,229,255,.5)}
+.btn.dir{background:linear-gradient(90deg,var(--pink),var(--orange));box-shadow:0 0 18px rgba(255,61,242,.45)}
+.fab{position:fixed;right:16px;bottom:18px;z-index:55;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;text-decoration:none;
+  font:800 .9rem 'Montserrat';color:#05060f;background:linear-gradient(90deg,#25d366,var(--green));box-shadow:0 0 0 0 rgba(57,255,20,.7);animation:ring 2s infinite;transition:transform .25s}
+.fab:hover{transform:scale(1.07)}
+@keyframes ring{70%{box-shadow:0 0 0 18px rgba(57,255,20,0)}100%{box-shadow:0 0 0 0 rgba(57,255,20,0)}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);z-index:200;padding:12px 20px;border-radius:14px;background:#0a0f26;border:1.5px solid var(--green);
+  color:var(--text);font-size:.88rem;box-shadow:0 0 24px rgba(57,255,20,.4);opacity:0;pointer-events:none;transition:.3s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.lg{display:inline-flex;align-items:center;gap:10px;margin:2px 0 12px;padding:8px 20px;border-radius:999px;font:800 clamp(.95rem,2.6vw,1.2rem) 'Montserrat';
+  background:linear-gradient(90deg,rgba(255,61,242,.25),rgba(0,229,255,.25));border:1.5px solid var(--pink);box-shadow:0 0 20px rgba(255,61,242,.45)}
+.lg i{font-style:normal;color:var(--orange)}
+.have{display:flex;flex-wrap:wrap;gap:9px}
+.have span{padding:9px 16px;border-radius:999px;font:700 .84rem 'Montserrat';border:1.5px solid var(--c);color:var(--text);
+  background:color-mix(in srgb,var(--c) 14%,transparent);transition:transform .25s,box-shadow .25s}
+.have span:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 0 18px var(--c)}
+.webtile{display:flex;align-items:center;gap:14px;margin-top:20px;padding:16px 20px;border-radius:22px;text-decoration:none;color:var(--text);border:1.5px solid var(--cyan);
+  background:linear-gradient(120deg,rgba(0,229,255,.22),rgba(57,255,20,.16));box-shadow:0 0 22px rgba(0,229,255,.4);transition:transform .3s,box-shadow .3s}
+.webtile:hover{transform:translateY(-4px) scale(1.01);box-shadow:0 0 38px var(--cyan)}
+.webtile b{font:800 1.05rem 'Montserrat';display:block}
+.webtile small{color:var(--muted);font-size:.78rem}
+.globe{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:linear-gradient(135deg,var(--cyan),var(--green));box-shadow:0 0 18px var(--cyan);flex:none}
+.arr{margin-inline-start:auto;font:900 2rem 'Montserrat';color:var(--cyan)}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.langbtn{position:fixed;top:12px;right:12px;z-index:70;padding:9px 18px;border:0;border-radius:999px;cursor:pointer;font:800 .9rem 'Noto Naskh Arabic','Montserrat',sans-serif;
+  color:#05060f;background:linear-gradient(90deg,var(--cyan),var(--green));box-shadow:0 0 18px rgba(0,229,255,.6);transition:transform .25s,box-shadow .25s}
+.langbtn:hover{transform:translateY(-2px) scale(1.06);box-shadow:0 0 30px var(--cyan)}
+html[lang=ur] *:not(.c){font-family:'Noto Naskh Arabic','Poppins',sans-serif!important;letter-spacing:0!important}
+html[lang=ur] body{line-height:1.75}
+html[dir=rtl] .arr{transform:scaleX(-1)}
+html[dir=rtl] .hero{padding-top:56px}
+/* mobile quick bar */
+.bar{display:none}
+
+/* ---------- MODAL ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:14px;background:rgba(3,5,14,.84);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:.3s}
+.modal.show{opacity:1;visibility:visible}
+.box{width:min(760px,100%);max-height:92vh;overflow:auto;border-radius:26px;position:relative;border:3px solid transparent;
+  background:linear-gradient(#0a0f26,#0a0f26) padding-box,linear-gradient(120deg,var(--mc,var(--green)),var(--cyan),var(--orange)) border-box;
+  box-shadow:0 0 60px color-mix(in srgb,var(--mc,var(--green)) 50%,transparent);transform:scale(.88) translateY(20px);transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+.modal.show .box{transform:none}
+.box>img{width:100%;height:min(300px,38vh);object-fit:cover;display:block;border-radius:22px 22px 0 0;background:linear-gradient(135deg,var(--mc),#1a0b3a)}
+.thumbs{display:flex;gap:8px;padding:10px 12px 0;overflow-x:auto}
+.thumbs img{width:78px;height:56px;flex:none;object-fit:cover;border-radius:12px;cursor:pointer;border:2px solid transparent;opacity:.75;transition:.2s}
+.thumbs img:hover,.thumbs img.on{opacity:1;border-color:var(--mc);transform:translateY(-2px);box-shadow:0 0 14px var(--mc)}
+.mb{padding:16px 20px 20px}
+.mb h3{font:900 1.5rem 'Montserrat';color:var(--mc)}
+.mb p{color:var(--muted);margin:6px 0 12px;line-height:1.55;font-size:.92rem}
+.mb ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.mb li{font-size:.84rem;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.07);border-inline-start:3px solid var(--mc)}
+.mb .acts{display:flex;gap:10px;flex-wrap:wrap}
+.x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;cursor:pointer;background:var(--orange);color:#05060f;font-weight:900;font-size:1.05rem;transition:.2s;z-index:2}
+.x:hover{transform:scale(1.15) rotate(90deg);box-shadow:0 0 18px #fff}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:960px){.main{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}.o{grid-column:1/-1}}
+@media(max-width:620px){
+  .fab{display:none}
+  .zones{grid-template-columns:1fr 1fr;gap:10px}
+  .zone .im{height:100px}.zone p{font-size:.74rem}
+  .side{grid-template-columns:1fr}
+  .mb ul{grid-template-columns:1fr}
+  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:8px 10px;background:rgba(7,9,20,.92);backdrop-filter:blur(10px);border-top:1px solid var(--green)}
+  .bar .btn{flex:1;padding:11px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
 </style>
 </head>
 <body>
+<button class="langbtn" id="langBtn" aria-label="Change language">اردو</button>
 <div class="wrap">
-<header class="hero"><i class="sh a1"></i><i class="sh a2"></i><i class="sh a3"></i><i class="sh a4"></i><span class="live-pill" id="livePill"><i class="dot"></i><span id="liveTxt">Checking hours…</span></span><h1 id="title" aria-label="FIT NATION GYM, TARNOL"></h1><p class="tag">Push your limits. <b>Build your legacy.</b> Tarnol's home for real strength.</p><div class="hero-btns"><a class="btn call callLink" href="#">📞 Call Naeem</a><a class="btn wa waLink" href="#" target="_blank" rel="noopener">💬 WhatsApp</a></div></header>
-<main class="main"><section><h2 class="sec-title"><i></i>Zones &amp; Services — tap any card</h2><div class="zones" id="zones">
-<button class="zone z1" data-title="Strength Training" data-desc="Our heavy zone is built for serious lifters. Power racks, barbells, benches and loaded plates give you everything for squats, bench press and deadlifts, with space to train safely." data-points="Power racks &amp; barbells|Flat, incline &amp; decline benches|Full plate and dumbbell range|Spotter-friendly layout" data-img="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1200&amp;q=70"><div class="im"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="Strength training" loading="lazy"></div><div class="bd"><h3>Strength Training</h3><p>Build muscle and raw power with heavy free weights.</p><span class="more">Details</span></div></button>
-<button class="zone z2" data-title="Cardio Machines" data-desc="Burn fat and build stamina on modern cardio equipment. Perfect for warm-ups, fat-loss plans and endurance training, whatever your fitness level." data-points="Treadmills|Exercise bikes|Cross trainers|Steady-state &amp; interval friendly" data-img="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&amp;fit=crop&amp;w=1200&amp;q=70"><div class="im"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="Cardio machines" loading="lazy"></div><div class="bd"><h3>Cardio Machines</h3><p>Boost endurance and torch calories every session.</p><span class="more">Details</span></div></button>
-<button class="zone z3" data-title="Stretching &amp; Mobility" data-desc="Recover faster and move better. Our open mat area is for stretching, mobility drills and cool-downs that keep your joints healthy and reduce injury risk." data-points="Open floor &amp; mats|Guided stretching routines|Cool-down space|Great for recovery days" data-img="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&amp;fit=crop&amp;w=1200&amp;q=70"><div class="im"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="Stretching and mobility" loading="lazy"></div><div class="bd"><h3>Stretching &amp; Mobility</h3><p>Stay flexible, recover well and prevent injuries.</p><span class="more">Details</span></div></button>
-<button class="zone z4" data-title="Personal Coaching" data-desc="Train with a plan. One-on-one coaching with a program built around your goals, with form checks, progress tracking and steady motivation." data-points="Custom workout plans|Form correction|Fat-loss &amp; muscle-gain goals|Progress check-ins" data-img="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&amp;fit=crop&amp;w=1200&amp;q=70"><div class="im"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="Personal coaching" loading="lazy"></div><div class="bd"><h3>Personal Coaching</h3><p>A plan made for you, with a coach in your corner.</p><span class="more">Details</span></div></button>
-<button class="zone z5" data-title="Dumbbell Zone" data-desc="A full dumbbell range from light to heavy for isolation work, hypertrophy sets and supersets, all within easy reach of the benches." data-points="Light to heavy dumbbells|Adjustable benches|Mirrors for form checks|Ideal for all levels" data-img="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&amp;fit=crop&amp;w=1200&amp;q=70"><div class="im"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="Dumbbell zone" loading="lazy"></div><div class="bd"><h3>Dumbbell Zone</h3><p>Shape and sculpt with a complete dumbbell range.</p><span class="more">Details</span></div></button>
-<button class="zone z6" data-title="Machines &amp; Functional Floor" data-desc="Guided machines for chest, back, legs and shoulders, plus an open functional area for HIIT, ropes and kettlebells. Safe for beginners and great for variety." data-points="Chest, back &amp; leg machines|Kettlebells &amp; ropes|HIIT-friendly open floor|Beginner-safe movements" data-img="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&amp;fit=crop&amp;w=1200&amp;q=70"><div class="im"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&amp;fit=crop&amp;w=700&amp;q=70" alt="Machines and functional area" loading="lazy"></div><div class="bd"><h3>Machines &amp; Functional</h3><p>Guided machines plus an open floor for HIIT.</p><span class="more">Details</span></div></button>
-</div></section>
-<aside class="side"><section class="card t"><h2><span class="ico">⏰</span>Gym Timings</h2><div class="row"><div>Saturday – Thursday<small>🌅 Morning &amp; 🌙 Evening shifts</small><small><b>5:30 AM – 2:30 AM</b></small></div><span class="badge open">OPEN</span></div><div class="row"><div>Friday<small>Weekly rest day</small></div><span class="badge closed">CLOSED</span></div></section><section class="card l"><h2><span class="ico">📍</span>Location</h2><div class="addr"><span class="pin">📍</span><div><b>Fit Nation Gym</b><br>Tarnol, Islamabad<br><span style="color:var(--muted)">[Plaza Name], [Road Name]<br>Near: [Landmark]</span></div></div></section><section class="card o"><h2><span class="ico">👤</span>Owner &amp; Contact</h2><div class="owner"><div class="av">N</div><div><b>Naeem</b><span>Owner, Fit Nation Gym</span></div></div><a class="btn call block callLink" href="#">📞 Call Naeem: <span class="num">+92 3XX-XXXXXXX</span></a><a class="btn wa block waLink" href="#" target="_blank" rel="noopener">💬 WhatsApp Naeem</a></section></aside></main><footer>© Fit Nation Gym, Tarnol · Owner: Naeem</footer></div>
-<div class="bar"><a class="btn call callLink" href="#">📞 Call</a><a class="btn wa waLink" href="#" target="_blank" rel="noopener">💬 WhatsApp</a></div>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Zone details"><div class="box" id="box"><button class="x" id="close" aria-label="Close">✕</button><img id="mImg" src="" alt=""><div class="mb"><h3 id="mTitle"></h3><p id="mDesc"></p><ul id="mList"></ul><div class="acts"><a class="btn call callLink" href="#">📞 Call Naeem</a><a class="btn wa waLink" href="#" target="_blank" rel="noopener">💬 Ask on WhatsApp</a></div></div></div></div>
+
+  <!-- ================= HERO BANNER ================= -->
+  <header class="hero">
+    <i class="sh a1"></i><i class="sh a2"></i><i class="sh a3"></i><i class="sh a4"></i>
+    <span class="live-pill" id="livePill"><i class="dot"></i><span id="liveTxt">Checking hours…</span></span>
+    <h1 id="title" aria-label="FIT NATION GYM, TARNOL"></h1>
+    <p class="lg"><span>👩 Ladies</span><i>&amp;</i><span>👨 Gents</span></p>
+    <p class="tag">Push your limits. <b>Build your legacy.</b> Tarnol's home for real strength.</p>
+    <div class="hero-btns">
+      <a class="btn call callLink" href="#">📞 Call Now</a>
+      <a class="btn wa waLink" href="#">💬 WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- ================= MAIN GRID ================= -->
+  <main class="main">
+
+    <!-- LEFT: ZONES & SERVICES -->
+    <section>
+      <h2 class="sec-title"><i></i>Zones &amp; Services — tap any card</h2>
+      <div class="zones" id="zones">
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL: change the img src below, and the data-img attribute on the same button -->
+        <button class="zone z1" data-title="Strength Training" data-art="strength" data-ids="1534438327276-14e5300c3a48|1517836357463-d25dfeac3438|1599058917212-d750089bc07e|1558611848-73f7eb4001a1" data-desc="Our heavy zone is built for serious lifters. Power racks, barbells, benches and loaded plates give you everything for squats, bench press and deadlifts, with space to train safely."
+          data-points="Power racks &amp; barbells|Flat, incline &amp; decline benches|Full plate and dumbbell range|Spotter-friendly layout"
+          data-img="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">🏋️</b><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=70" alt="Strength training" loading="lazy"></div>
+          <div class="bd"><h3>Strength Training</h3><p>Build muscle and raw power with heavy free weights.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z2" data-title="Cardio Machines" data-art="cardio" data-ids="1540497077202-7c8a3999166f|1576678927484-cc907957088c|1593079831268-3381b0db4a77|1574680096145-d05b474e2155" data-desc="Burn fat and build stamina on modern cardio equipment. Perfect for warm-ups, fat-loss plans and endurance training, whatever your fitness level."
+          data-points="Treadmills &amp; running|Exercise bikes &amp; cycling|Cross trainers|Steady-state &amp; interval friendly"
+          data-img="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">🏃</b><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=700&q=70" alt="Cardio machines" loading="lazy"></div>
+          <div class="bd"><h3>Cardio Machines</h3><p>Boost endurance and torch calories every session.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z3" data-title="Stretching &amp; Mobility" data-art="stretch" data-ids="1544367567-0f2fcb009e0b|1518611012118-696072aa579a|1506629082955-511b1aa562c8" data-desc="Recover faster and move better. Our open mat area is for stretching, mobility drills and cool-downs that keep your joints healthy and reduce injury risk."
+          data-points="Open floor &amp; mats|Guided stretching routines|Cool-down space|Great for recovery days"
+          data-img="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">🧘</b><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=70" alt="Stretching and mobility" loading="lazy"></div>
+          <div class="bd"><h3>Stretching &amp; Mobility</h3><p>Stay flexible, recover well and prevent injuries.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z4" data-title="Personal Coaching" data-art="coach" data-ids="1534258936925-c58bed479fcb|1571019614242-c5c5dee9f50b|1549576490-b0b4831ef60a" data-desc="Train with a plan. One-on-one coaching with a program built around your goals, with form checks, progress tracking and steady motivation."
+          data-points="Custom workout plans|Form correction|Fat-loss &amp; muscle-gain goals|Progress check-ins"
+          data-img="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">🎯</b><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=700&q=70" alt="Personal coaching" loading="lazy"></div>
+          <div class="bd"><h3>Personal Coaching</h3><p>A plan made for you, with a coach in your corner.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z5" data-title="Dumbbell Zone" data-art="dumbbell" data-ids="1571902943202-507ec2618e8f|1583454110551-21f2fa2afe61|1534438327276-14e5300c3a48" data-desc="A full dumbbell range from light to heavy for isolation work, hypertrophy sets and supersets, all within easy reach of the benches."
+          data-points="Light to heavy dumbbells|Adjustable benches|Mirrors for form checks|Ideal for all levels"
+          data-img="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">💪</b><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=700&q=70" alt="Dumbbell zone" loading="lazy"></div>
+          <div class="bd"><h3>Dumbbell Zone</h3><p>Shape and sculpt with a complete dumbbell range.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z6" data-title="Machines &amp; Functional Floor" data-art="machines" data-ids="1581009146145-b5ef050c2e1e|1534367507873-d2d7e24c797f|1574680096145-d05b474e2155" data-desc="Guided machines for chest, back, legs and shoulders, plus an open functional area for HIIT, ropes and kettlebells. Safe for beginners and great for variety."
+          data-points="Chest, back &amp; leg machines|Kettlebells &amp; ropes|HIIT-friendly open floor|Beginner-safe movements"
+          data-img="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">⚙️</b><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=70" alt="Machines and functional area" loading="lazy"></div>
+          <div class="bd"><h3>Machines &amp; Functional</h3><p>Guided machines plus an open floor for HIIT.</p><span class="more">Details</span></div>
+        </button>
+
+      </div>
+
+      <!-- WHAT WE HAVE (edit this list to match your gym) -->
+      <h2 class="sec-title" style="margin-top:20px"><i></i>What we have at Fit Nation</h2>
+      <div class="have">
+        <span style="--c:var(--pink)">👩👨 Ladies &amp; Gents</span>
+        <span style="--c:var(--orange)">❤️ Cardio</span>
+        <span style="--c:var(--green)">🏃 Running (Treadmills)</span>
+        <span style="--c:var(--cyan)">🚴 Cycling</span>
+        <span style="--c:var(--green)">🏋️ Strength Training</span>
+        <span style="--c:#ffd000">💪 Dumbbells &amp; Free Weights</span>
+        <span style="--c:#8a7dff">⚙️ Weight Machines</span>
+        <span style="--c:var(--cyan)">🧘 Stretching &amp; Mobility</span>
+        <span style="--c:var(--pink)">🎯 Personal Coaching</span>
+      </div>
+
+      <!-- OUR WEBSITE BUTTON (change the link in WEBSITE_URL in the script) -->
+      <a class="webtile" id="webLink" href="#" target="_blank" rel="noopener">
+        <span class="globe">🌐</span>
+        <span><b>Our Website</b><small>Fit Nation Gym, Tarnol · opens in Chrome</small></span>
+        <span class="arr">›</span>
+      </a>
+    </section>
+
+    <!-- RIGHT: TIMINGS, LOCATION, OWNER -->
+    <aside class="side">
+
+      <section class="card t">
+        <h2><span class="ico">⏰</span>Gym Timings</h2>
+        <!-- EDIT TIMINGS HERE -->
+        <div class="row"><div>Saturday – Thursday<small>🌅 Morning &amp; 🌙 Evening shifts</small><small><b>5:30 AM – 2:30 AM</b></small></div><span class="badge open">OPEN</span></div>
+        <div class="row"><div>Friday<small>Weekly rest day</small></div><span class="badge closed">CLOSED</span></div>
+      </section>
+
+      <section class="card l">
+        <h2><span class="ico">📍</span>Location</h2>
+        <a class="addr maplink" id="mapCard" href="#" target="_blank" rel="noopener" aria-label="Open Fit Nation Gym in Google Maps">
+          <span class="pin">📍</span>
+          <div><b>Fit Nation Gym</b> · Ladies &amp; Gents<br>Tarnol, Islamabad<br>
+          <!-- REPLACE WITH EXACT PLAZA / ROAD NAME -->
+          <span style="color:var(--muted)">[Plaza Name], [Road Name]<br>Near: [Landmark]</span></div>
+        </a>
+        <a class="btn maps block" id="mapBtn" href="#" target="_blank" rel="noopener" style="margin-top:12px;margin-bottom:8px">🗺️ Open in Google Maps</a>
+        <a class="btn dir block" id="dirBtn" href="#" target="_blank" rel="noopener">🧭 Get Directions</a>
+      </section>
+
+      <section class="card o">
+        <h2><span class="ico">👤</span>Owner &amp; Contact</h2>
+        <div class="owner"><div class="av">M</div><div><b>Muhammad Naeem</b><span>Owner, Fit Nation Gym</span></div></div>
+        <a class="btn call block callLink" href="#">📞 Call Now: <span class="num">+92 3XX-XXXXXXX</span></a>
+        <a class="btn wa block waLink" href="#">💬 WhatsApp Now</a>
+      </section>
+
+    </aside>
+  </main>
+  <footer>© Fit Nation Gym, Tarnol · Ladies &amp; Gents · Owner: Muhammad Naeem</footer>
+</div>
+
+<a class="fab waLink" href="#" aria-label="Chat on WhatsApp">💬<span>Chat with us</span></a>
+<div class="toast" id="toast"></div>
+
+<!-- Mobile quick bar -->
+<div class="bar">
+  <a class="btn call callLink" href="#">📞 Call</a>
+  <a class="btn wa waLink" href="#">💬 WhatsApp</a>
+</div>
+
+<!-- ================= MODAL ================= -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Zone details">
+  <div class="box" id="box">
+    <button class="x" id="close" aria-label="Close">✕</button>
+    <img id="mImg" src="" alt="">
+    <div class="thumbs" id="mThumbs"></div>
+    <div class="mb">
+      <h3 id="mTitle"></h3><p id="mDesc"></p><ul id="mList"></ul>
+      <div class="acts"><a class="btn call callLink" href="#">📞 Call Now</a><a class="btn wa waLink" href="#">💬 Ask on WhatsApp</a></div>
+    </div>
+  </div>
+</div>
+
 <script>
-const NAEEM_PHONE_DIGITS="923153588142";const NAEEM_PHONE_DISPLAY="+92 3153588142";const WA_MESSAGE="Hi Naeem, I want to know about Fit Nation Gym, Tarnol.";
-document.querySelectorAll('.callLink').forEach(a=>a.href="tel:+"+NAEEM_PHONE_DIGITS);document.querySelectorAll('.waLink').forEach(a=>a.href="https://wa.me/"+NAEEM_PHONE_DIGITS+"?text="+encodeURIComponent(WA_MESSAGE));document.querySelectorAll('.num').forEach(n=>n.textContent=NAEEM_PHONE_DISPLAY);
-const title=document.getElementById('title');let d=0;[["FIT","g1"],["NATION","g1"],["GYM,","g2"],["TARNOL",""]].forEach(([w,cls])=>{const s=document.createElement('span');s.className='w '+cls;[...w].forEach(ch=>{const c=document.createElement('span');c.className='c';c.textContent=ch;c.style.animationDelay=(d+=.05)+'s';s.appendChild(c)});title.appendChild(s)});
-(function(){const n=new Date(),h=n.getHours()+n.getMinutes()/60;const day=h<2.5?(n.getDay()+6)%7:n.getDay();const open=day!==5&&(h>=5.5||h<2.5);document.getElementById('liveTxt').textContent=open?"We're OPEN now":(day===5?"Closed today (Friday)":"Closed right now");if(!open)document.getElementById('livePill').classList.add('off')})();
-document.querySelectorAll('.zone img, #mImg').forEach(i=>i.addEventListener('error',()=>{i.style.visibility='hidden'}));
-const modal=document.getElementById('modal'),box=document.getElementById('box');document.querySelectorAll('.zone').forEach(z=>z.addEventListener('click',()=>{box.style.setProperty('--mc',getComputedStyle(z).getPropertyValue('--c'));const img=document.getElementById('mImg');img.style.visibility='visible';img.src=z.dataset.img;img.alt=z.dataset.title;document.getElementById('mTitle').innerHTML=z.dataset.title;document.getElementById('mDesc').innerHTML=z.dataset.desc;document.getElementById('mList').innerHTML=z.dataset.points.split('|').map(p=>'<li>✔ '+p+'</li>').join('');modal.classList.add('show');document.body.style.overflow='hidden'}));const closeM=()=>{modal.classList.remove('show');document.body.style.overflow=''};document.getElementById('close').onclick=closeM;modal.addEventListener('click',e=>{if(e.target===modal)closeM()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
-    const isEn = this.innerText === 'English';
-    this.innerText = isEn ? 'اردو' : 'English';
+let lang = 'en';
 
-    const translations = {
-        "FIT NATION GYM, TARNOL": "فٹ نیشن جم، ترنول",
-        "Call Now": "ابھی کال کریں",
-        "WhatsApp": "واٹس ایپ",
-        
-"+92 315 3588144": "+92 315 3588144"
-​اس کے بعد فائل محفوظ کر دیں۔
-    };
+/* ========== EDIT MUHAMMAD NAEEM'S PHONE NUMBER HERE ==========
+   Digits only with country code (Pakistan = 92, no leading 0). Example: "923001234567" */
+const NAEEM_PHONE_DIGITS  = "923153588144";      // 0315 3588144 with country code (digits only)
+const NAEEM_PHONE_DISPLAY = "+92 315 3588144"; // how it is shown on the page
+const WA_MESSAGE = "Hi Muhammad Naeem, I want to know about Fit Nation Gym, Tarnol.";
 
-    document.querySelectorAll('*').forEach(el => {
-        const text = el.innerText.trim();
-        if (translations[text]) {
-            el.innerText = translations[text];
-        }
-    });
+document.querySelectorAll('.callLink').forEach(a => a.href = "tel:+" + NAEEM_PHONE_DIGITS);
+document.querySelectorAll('.waLink').forEach(a => a.href = "https://wa.me/" + NAEEM_PHONE_DIGITS + "?text=" + encodeURIComponent(WA_MESSAGE));
+document.querySelectorAll('.num').forEach(n => n.textContent = NAEEM_PHONE_DISPLAY);
+
+/* ========== DIRECT CALL & DIRECT WHATSAPP ========== */
+const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const toast = msg => { const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3200); };
+
+/* Opens a link on the whole phone (not just inside a small preview frame) */
+const go = url => { try { window.top.location.href = url; } catch(err) { window.location.href = url; } };
+const copyNum = () => { try { navigator.clipboard.writeText(NAEEM_PHONE_DISPLAY); } catch(err) {} };
+
+/* CALL: phone dialer opens with the number ready. Computer: number is copied. */
+document.querySelectorAll('.callLink').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  if (!isMobile) { copyNum(); toast(lang === 'ur' ? '📞 نمبر کاپی ہو گیا: ' + NAEEM_PHONE_DISPLAY : '📞 Number copied: ' + NAEEM_PHONE_DISPLAY); return; }
+  go('tel:+' + NAEEM_PHONE_DIGITS);
+  setTimeout(() => { if (!document.hidden) { copyNum(); toast(lang === 'ur' ? '📞 ' + NAEEM_PHONE_DISPLAY + ' (کاپی ہو گیا) - اسے فون ڈائلر میں پیسٹ کریں' : '📞 ' + NAEEM_PHONE_DISPLAY + ' (copied) - paste it in your phone dialer'); } }, 1500);
+}));
+
+/* WHATSAPP: opens the WhatsApp app directly with Muhammad Naeem's number. Never a website on phones. */
+const waText = encodeURIComponent(WA_MESSAGE);
+document.querySelectorAll('.waLink').forEach(a => {
+  if (!isMobile) { a.target = '_blank'; a.rel = 'noopener'; }
+  a.addEventListener('click', e => {
+    if (!isMobile) return;
+    e.preventDefault();
+    go('whatsapp://send?phone=' + NAEEM_PHONE_DIGITS + '&text=' + waText);
+    setTimeout(() => {
+      if (document.hidden) return;
+      copyNum(); toast(lang === 'ur' ? '💬 ' + NAEEM_PHONE_DISPLAY + ' (کاپی ہو گیا) - اسے واٹس ایپ میں پیسٹ کریں' : '💬 ' + NAEEM_PHONE_DISPLAY + ' (copied) - paste it in WhatsApp');
+      setTimeout(() => go('https://wa.me/' + NAEEM_PHONE_DIGITS + '?text=' + waText), 1800);
+    }, 1500);
+  });
 });
-</body>
-</html>
+
+/* Animated title */
+const title = document.getElementById('title'); let d = 0;
+[["FIT","g1"],["NATION","g1"],["GYM,","g2"],["TARNOL",""]].forEach(([w, cls]) => {
+  const s = document.createElement('span'); s.className = 'w ' + cls;
+  [...w].forEach(ch => { const c = document.createElement('span'); c.className = 'c'; c.textContent = ch; c.style.animationDelay = (d += .05) + 's'; s.appendChild(c); });
+  title.appendChild(s);
+});
+
+/* Live status: open 5:30 AM - 2:30 AM, closed on Friday (the night after Thursday still counts as open) */
+(function(){
+  const n = new Date(), h = n.getHours() + n.getMinutes() / 60;
+  const day = h < 2.5 ? (n.getDay() + 6) % 7 : n.getDay();   // after midnight belongs to the previous day
+  const open = day !== 5 && (h >= 5.5 || h < 2.5);
+  document.getElementById('liveTxt').textContent = open ? "We're OPEN now" : (day === 5 ? "Closed today (Friday)" : "Closed right now");
+  if (!open) document.getElementById('livePill').classList.add('off');
+})();
+
+/* ========== GOOGLE MAPS ==========
+   Best: open your gym on Google Maps, tap Share, copy the link, and paste it in MAPS_LINK below. */
+const MAPS_LINK = "https://www.google.com/maps?ftid=0x38df9700327c95eb:0x43c8d8a63acd89c9"; // your gym place on Google Maps
+const q = encodeURIComponent("Fit Nation Gym, Tarnol, Islamabad, Pakistan");
+const mapsUrl = MAPS_LINK || "https://www.google.com/maps/search/?api=1&query=" + q;
+const dirUrl  = "https://www.google.com/maps/dir/?api=1&destination=33.6515625,72.9078125"; // exact gym pin
+document.getElementById('mapCard').href = mapsUrl;
+document.getElementById('mapBtn').href = mapsUrl;
+document.getElementById('dirBtn').href = dirUrl;
+
+/* ========== GYM ILLUSTRATIONS (always visible, even offline; real photos show on top <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fit Nation Gym, Tarnol | Ladies &amp; Gents Gym in Islamabad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Poppins:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070914;--green:#39ff14;--orange:#ff6a00;--cyan:#00e5ff;--pink:#ff3df2;--red:#ff2d55;--text:#f2f6ff;--muted:#a9b4d3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Poppins',sans-serif;color:var(--text);background:var(--bg);min-height:100vh;overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(120px);opacity:.3;pointer-events:none}
+body::before{width:440px;height:440px;background:var(--pink);top:30%;left:-180px}
+body::after{width:480px;height:480px;background:var(--cyan);bottom:-180px;right:-160px}
+.wrap{max-width:1200px;margin:0 auto;padding:14px}
+
+/* ---------- HERO BANNER ---------- */
+.hero{
+  position:relative;overflow:hidden;border-radius:28px;padding:44px 24px 34px;text-align:center;border:2px solid transparent;
+  /* REPLACE WITH YOUR GYM PHOTO URL (banner background) */
+  background:
+    linear-gradient(180deg,rgba(7,9,20,.55),rgba(7,9,20,.9)) padding-box,
+    linear-gradient(120deg,rgba(255,106,0,.35),rgba(0,229,255,.3)) padding-box,
+    url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1600&q=70") center/cover padding-box,
+    linear-gradient(120deg,var(--green),var(--cyan),var(--orange),var(--pink),var(--green)) border-box;
+  background-size:auto,auto,cover,300% 100%;animation:flow 7s linear infinite;
+  box-shadow:0 0 44px rgba(57,255,20,.2);
+}
+@keyframes flow{to{background-position:0 0,0 0,center,300% 0}}
+.sh{position:absolute;border:3px solid;opacity:.55}
+.a1{width:84px;height:84px;border-color:var(--orange);top:-28px;left:5%;border-radius:18px;transform:rotate(22deg)}
+.a2{width:56px;height:56px;border-color:var(--cyan);bottom:16px;left:12%;border-radius:50%}
+.a3{width:110px;height:110px;border-color:var(--green);top:-38px;right:7%;border-radius:50%}
+.a4{width:64px;height:64px;border-color:var(--pink);bottom:12px;right:11%;border-radius:14px;transform:rotate(45deg)}
+.live-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:600;background:rgba(0,0,0,.5);border:1px solid var(--green);color:var(--green)}
+.live-pill.off{border-color:var(--red);color:#ff7a92}
+.dot{width:9px;height:9px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+h1{font:900 clamp(2rem,7vw,4.6rem)/1.02 'Montserrat',sans-serif;margin:14px 0 10px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 .26em;text-shadow:0 0 40px rgba(57,255,20,.35)}
+.w{display:inline-flex;overflow:hidden;padding-bottom:.06em}
+.c{display:inline-block;opacity:0;transform:translateY(110%) rotate(8deg);animation:up .7s cubic-bezier(.2,.9,.3,1.2) forwards;
+  background:linear-gradient(180deg,#fff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.g1 .c{background:linear-gradient(180deg,var(--green),#b6ff00);-webkit-background-clip:text;background-clip:text}
+.g2 .c{background:linear-gradient(180deg,#ffd000,var(--orange));-webkit-background-clip:text;background-clip:text}
+@keyframes up{to{opacity:1;transform:none}}
+.tag{font-size:clamp(.95rem,2.4vw,1.25rem);font-weight:500;opacity:0;animation:fade 1s 1.4s forwards}
+.tag b{color:var(--orange)}
+.hero-btns{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;opacity:0;animation:fade 1s 1.8s forwards}
+@keyframes fade{to{opacity:1}}
+
+/* ---------- BUTTONS ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:16px;border:0;cursor:pointer;
+  font:800 .92rem 'Montserrat',sans-serif;color:#05060f;text-decoration:none;transition:transform .25s,filter .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px) scale(1.04);filter:brightness(1.1)}
+.btn.call{background:linear-gradient(90deg,var(--orange),#ffd000);box-shadow:0 0 20px rgba(255,106,0,.55)}
+.btn.wa{background:linear-gradient(90deg,#25d366,var(--green));box-shadow:0 0 20px rgba(57,255,20,.5)}
+.btn.block{width:100%;margin-bottom:9px}
+
+/* ---------- MAIN GRID ---------- */
+.main{display:grid;grid-template-columns:1.75fr 1fr;gap:16px;margin-top:16px;align-items:start}
+.sec-title{font:900 1.25rem 'Montserrat';margin:2px 4px 12px;display:flex;align-items:center;gap:10px}
+.sec-title i{width:10px;height:26px;border-radius:6px;background:linear-gradient(var(--green),var(--cyan));box-shadow:0 0 12px var(--green)}
+.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.zone{
+  position:relative;border-radius:22px;overflow:hidden;cursor:pointer;text-align:left;color:inherit;font:inherit;padding:0;
+  background:#10142b;border:2px solid var(--c);box-shadow:0 0 16px color-mix(in srgb,var(--c) 40%,transparent);
+  transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column;
+}
+.zone:hover,.zone:focus-visible{transform:translateY(-7px) rotate(-.6deg);box-shadow:0 0 34px var(--c);outline:0}
+.zone .im{position:relative;height:128px;overflow:hidden;background:linear-gradient(135deg,var(--c),#1a0b3a)}
+.zone img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.em{display:none;position:absolute;inset:0;display:grid;place-items:center;font-size:2.8rem;filter:drop-shadow(0 0 14px #fff8)}
+.zone:hover img{transform:scale(1.14)}
+.zone .bd{padding:12px 14px 14px;flex:1}
+.zone h3{font:800 .98rem 'Montserrat';color:var(--c);margin-bottom:5px}
+.zone p{font-size:.8rem;color:var(--muted);line-height:1.45}
+.zone .more{display:inline-block;margin-top:8px;font:700 .75rem 'Montserrat';padding:4px 12px;border-radius:999px;background:var(--c);color:#05060f}
+.z1{--c:var(--green)}.z2{--c:var(--orange)}.z3{--c:var(--cyan)}.z4{--c:var(--pink)}.z5{--c:#ffd000}.z6{--c:#8a7dff}
+
+/* ---------- SIDEBAR CARDS ---------- */
+.side{display:grid;gap:14px}
+.card{background:rgba(255,255,255,.06);backdrop-filter:blur(10px);border-radius:22px;padding:16px;border:1.5px solid var(--c);
+  box-shadow:0 0 16px color-mix(in srgb,var(--c) 40%,transparent);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 30px var(--c)}
+.card h2{font:800 1.02rem 'Montserrat';display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ico{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--c);color:#05060f;box-shadow:0 0 12px var(--c)}
+.t{--c:var(--orange)}.l{--c:var(--cyan)}.o{--c:var(--green)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06);margin-bottom:8px;font-size:.86rem}
+.row small{display:block;color:var(--muted);font-size:.74rem;margin-top:2px}
+.badge{padding:4px 12px;border-radius:999px;font:800 .72rem 'Montserrat';white-space:nowrap}
+.open{background:rgba(57,255,20,.15);color:var(--green);border:1px solid var(--green);box-shadow:0 0 12px rgba(57,255,20,.5)}
+.closed{background:rgba(255,45,85,.2);color:#ff7a92;border:1px solid var(--red);box-shadow:0 0 18px var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 32px var(--red)}}
+.addr{font-size:.86rem;line-height:1.55;display:flex;gap:12px;align-items:center}
+.pin{font-size:2.3rem;filter:drop-shadow(0 0 12px var(--cyan));animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.owner{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:900 1.4rem 'Montserrat';color:#05060f;background:linear-gradient(135deg,var(--green),var(--cyan));box-shadow:0 0 18px var(--green)}
+.owner b{font:800 1.1rem 'Montserrat'}
+.owner span{display:block;font-size:.78rem;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.75rem;padding:18px 0 80px}
+
+.maplink{color:inherit;text-decoration:none;cursor:pointer;border-radius:14px;transition:background .25s}
+.maplink:hover{background:rgba(0,229,255,.12)}
+.btn.maps{background:linear-gradient(90deg,var(--cyan),#6aa8ff);box-shadow:0 0 18px rgba(0,229,255,.5)}
+.btn.dir{background:linear-gradient(90deg,var(--pink),var(--orange));box-shadow:0 0 18px rgba(255,61,242,.45)}
+.fab{position:fixed;right:16px;bottom:18px;z-index:55;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;text-decoration:none;
+  font:800 .9rem 'Montserrat';color:#05060f;background:linear-gradient(90deg,#25d366,var(--green));box-shadow:0 0 0 0 rgba(57,255,20,.7);animation:ring 2s infinite;transition:transform .25s}
+.fab:hover{transform:scale(1.07)}
+@keyframes ring{70%{box-shadow:0 0 0 18px rgba(57,255,20,0)}100%{box-shadow:0 0 0 0 rgba(57,255,20,0)}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);z-index:200;padding:12px 20px;border-radius:14px;background:#0a0f26;border:1.5px solid var(--green);
+  color:var(--text);font-size:.88rem;box-shadow:0 0 24px rgba(57,255,20,.4);opacity:0;pointer-events:none;transition:.3s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.lg{display:inline-flex;align-items:center;gap:10px;margin:2px 0 12px;padding:8px 20px;border-radius:999px;font:800 clamp(.95rem,2.6vw,1.2rem) 'Montserrat';
+  background:linear-gradient(90deg,rgba(255,61,242,.25),rgba(0,229,255,.25));border:1.5px solid var(--pink);box-shadow:0 0 20px rgba(255,61,242,.45)}
+.lg i{font-style:normal;color:var(--orange)}
+.have{display:flex;flex-wrap:wrap;gap:9px}
+.have span{padding:9px 16px;border-radius:999px;font:700 .84rem 'Montserrat';border:1.5px solid var(--c);color:var(--text);
+  background:color-mix(in srgb,var(--c) 14%,transparent);transition:transform .25s,box-shadow .25s}
+.have span:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 0 18px var(--c)}
+.webtile{display:flex;align-items:center;gap:14px;margin-top:20px;padding:16px 20px;border-radius:22px;text-decoration:none;color:var(--text);border:1.5px solid var(--cyan);
+  background:linear-gradient(120deg,rgba(0,229,255,.22),rgba(57,255,20,.16));box-shadow:0 0 22px rgba(0,229,255,.4);transition:transform .3s,box-shadow .3s}
+.webtile:hover{transform:translateY(-4px) scale(1.01);box-shadow:0 0 38px var(--cyan)}
+.webtile b{font:800 1.05rem 'Montserrat';display:block}
+.webtile small{color:var(--muted);font-size:.78rem}
+.globe{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:linear-gradient(135deg,var(--cyan),var(--green));box-shadow:0 0 18px var(--cyan);flex:none}
+.arr{margin-inline-start:auto;font:900 2rem 'Montserrat';color:var(--cyan)}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.langbtn{position:fixed;top:12px;right:12px;z-index:70;padding:9px 18px;border:0;border-radius:999px;cursor:pointer;font:800 .9rem 'Noto Naskh Arabic','Montserrat',sans-serif;
+  color:#05060f;background:linear-gradient(90deg,var(--cyan),var(--green));box-shadow:0 0 18px rgba(0,229,255,.6);transition:transform .25s,box-shadow .25s}
+.langbtn:hover{transform:translateY(-2px) scale(1.06);box-shadow:0 0 30px var(--cyan)}
+html[lang=ur] *:not(.c){font-family:'Noto Naskh Arabic','Poppins',sans-serif!important;letter-spacing:0!important}
+html[lang=ur] body{line-height:1.75}
+html[dir=rtl] .arr{transform:scaleX(-1)}
+html[dir=rtl] .hero{padding-top:56px}
+/* mobile quick bar */
+.bar{display:none}
+
+/* ---------- MODAL ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:14px;background:rgba(3,5,14,.84);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:.3s}
+.modal.show{opacity:1;visibility:visible}
+.box{width:min(760px,100%);max-height:92vh;overflow:auto;border-radius:26px;position:relative;border:3px solid transparent;
+  background:linear-gradient(#0a0f26,#0a0f26) padding-box,linear-gradient(120deg,var(--mc,var(--green)),var(--cyan),var(--orange)) border-box;
+  box-shadow:0 0 60px color-mix(in srgb,var(--mc,var(--green)) 50%,transparent);transform:scale(.88) translateY(20px);transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+.modal.show .box{transform:none}
+.box>img{width:100%;height:min(300px,38vh);object-fit:cover;display:block;border-radius:22px 22px 0 0;background:linear-gradient(135deg,var(--mc),#1a0b3a)}
+.thumbs{display:flex;gap:8px;padding:10px 12px 0;overflow-x:auto}
+.thumbs img{width:78px;height:56px;flex:none;object-fit:cover;border-radius:12px;cursor:pointer;border:2px solid transparent;opacity:.75;transition:.2s}
+.thumbs img:hover,.thumbs img.on{opacity:1;border-color:var(--mc);transform:translateY(-2px);box-shadow:0 0 14px var(--mc)}
+.mb{padding:16px 20px 20px}
+.mb h3{font:900 1.5rem 'Montserrat';color:var(--mc)}
+.mb p{color:var(--muted);margin:6px 0 12px;line-height:1.55;font-size:.92rem}
+.mb ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.mb li{font-size:.84rem;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.07);border-inline-start:3px solid var(--mc)}
+.mb .acts{display:flex;gap:10px;flex-wrap:wrap}
+.x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;cursor:pointer;background:var(--orange);color:#05060f;font-weight:900;font-size:1.05rem;transition:.2s;z-index:2}
+.x:hover{transform:scale(1.15) rotate(90deg);box-shadow:0 0 18px #fff}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:960px){.main{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}.o{grid-column:1/-1}}
+@media(max-width:620px){
+  .fab{display:none}
+  .zones{grid-template-columns:1fr 1fr;gap:10px}
+  .zone .im{height:100px}.zone p{font-size:.74rem}
+  .side{grid-template-columns:1fr}
+  .mb ul{grid-template-columns:1fr}
+  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:8px 10px;background:rgba(7,9,20,.92);backdrop-filter:blur(10px);border-top:1px solid var(--green)}
+  .bar .btn{flex:1;padding:11px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<button class="langbtn" id="langBtn" aria-label="Change language">اردو</button>
+<div class="wrap">
+
+  <!-- ================= HERO BANNER ================= -->
+  <header class="hero">
+    <i class="sh a1"></i><i class="sh a2"></i><i class="sh a3"></i><i class="sh a4"></i>
+    <span class="live-pill" id="livePill"><i class="dot"></i><span id="liveTxt">Checking hours…</span></span>
+    <h1 id="title" aria-label="FIT NATION GYM, TARNOL"></h1>
+    <p class="lg"><span>👩 Ladies</span><i>&amp;</i><span>👨 Gents</span></p>
+    <p class="tag">Push your limits. <b>Build your legacy.</b> Tarnol's home for real strength.</p>
+    <div class="hero-btns">
+      <a class="btn call callLink" href="#">📞 Call Now</a>
+      <a class="btn wa waLink" href="#">💬 WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- ================= MAIN GRID ================= -->
+  <main class="main">
+
+    <!-- LEFT: ZONES & SERVICES -->
+    <section>
+      <h2 class="sec-title"><i></i>Zones &amp; Services — tap any card</h2>
+      <div class="zones" id="zones">
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL: change the img src below, and the data-img attribute on the same button -->
+        <button class="zone z1" data-title="Strength Training" data-art="strength" data-ids="1534438327276-14e5300c3a48|1517836357463-d25dfeac3438|1599058917212-d750089bc07e|1558611848-73f7eb4001a1" data-desc="Our heavy zone is built for serious lifters. Power racks, barbells, benches and loaded plates give you everything for squats, bench press and deadlifts, with space to train safely."
+          data-points="Power racks &amp; barbells|Flat, incline &amp; decline benches|Full plate and dumbbell range|Spotter-friendly layout"
+          data-img="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">🏋️</b><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=70" alt="Strength training" loading="lazy"></div>
+          <div class="bd"><h3>Strength Training</h3><p>Build muscle and raw power with heavy free weights.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z2" data-title="Cardio Machines" data-art="cardio" data-ids="1540497077202-7c8a3999166f|1576678927484-cc907957088c|1593079831268-3381b0db4a77|1574680096145-d05b474e2155" data-desc="Burn fat and build stamina on modern cardio equipment. Perfect for warm-ups, fat-loss plans and endurance training, whatever your fitness level."
+          data-points="Treadmills &amp; running|Exercise bikes &amp; cycling|Cross trainers|Steady-state &amp; interval friendly"
+          data-img="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">🏃</b><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=700&q=70" alt="Cardio machines" loading="lazy"></div>
+          <div class="bd"><h3>Cardio Machines</h3><p>Boost endurance and torch calories every session.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z3" data-title="Stretching &amp; Mobility" data-art="stretch" data-ids="1544367567-0f2fcb009e0b|1518611012118-696072aa579a|1506629082955-511b1aa562c8" data-desc="Recover faster and move better. Our open mat area is for stretching, mobility drills and cool-downs that keep your joints healthy and reduce injury risk."
+          data-points="Open floor &amp; mats|Guided stretching routines|Cool-down space|Great for recovery days"
+          data-img="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">🧘</b><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=70" alt="Stretching and mobility" loading="lazy"></div>
+          <div class="bd"><h3>Stretching &amp; Mobility</h3><p>Stay flexible, recover well and prevent injuries.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z4" data-title="Personal Coaching" data-art="coach" data-ids="1534258936925-c58bed479fcb|1571019614242-c5c5dee9f50b|1549576490-b0b4831ef60a" data-desc="Train with a plan. One-on-one coaching with a program built around your goals, with form checks, progress tracking and steady motivation."
+          data-points="Custom workout plans|Form correction|Fat-loss &amp; muscle-gain goals|Progress check-ins"
+          data-img="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">🎯</b><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=700&q=70" alt="Personal coaching" loading="lazy"></div>
+          <div class="bd"><h3>Personal Coaching</h3><p>A plan made for you, with a coach in your corner.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z5" data-title="Dumbbell Zone" data-art="dumbbell" data-ids="1571902943202-507ec2618e8f|1583454110551-21f2fa2afe61|1534438327276-14e5300c3a48" data-desc="A full dumbbell range from light to heavy for isolation work, hypertrophy sets and supersets, all within easy reach of the benches."
+          data-points="Light to heavy dumbbells|Adjustable benches|Mirrors for form checks|Ideal for all levels"
+          data-img="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">💪</b><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=700&q=70" alt="Dumbbell zone" loading="lazy"></div>
+          <div class="bd"><h3>Dumbbell Zone</h3><p>Shape and sculpt with a complete dumbbell range.</p><span class="more">Details</span></div>
+        </button>
+
+        <!-- REPLACE WITH YOUR GYM PHOTO URL -->
+        <button class="zone z6" data-title="Machines &amp; Functional Floor" data-art="machines" data-ids="1581009146145-b5ef050c2e1e|1534367507873-d2d7e24c797f|1574680096145-d05b474e2155" data-desc="Guided machines for chest, back, legs and shoulders, plus an open functional area for HIIT, ropes and kettlebells. Safe for beginners and great for variety."
+          data-points="Chest, back &amp; leg machines|Kettlebells &amp; ropes|HIIT-friendly open floor|Beginner-safe movements"
+          data-img="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=70">
+          <div class="im"><b class="em">⚙️</b><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=70" alt="Machines and functional area" loading="lazy"></div>
+          <div class="bd"><h3>Machines &amp; Functional</h3><p>Guided machines plus an open floor for HIIT.</p><span class="more">Details</span></div>
+        </button>
+
+      </div>
+
+      <!-- WHAT WE HAVE (edit this list to match your gym) -->
+      <h2 class="sec-title" style="margin-top:20px"><i></i>What we have at Fit Nation</h2>
+      <div class="have">
+        <span style="--c:var(--pink)">👩👨 Ladies &amp; Gents</span>
+        <span style="--c:var(--orange)">❤️ Cardio</span>
+        <span style="--c:var(--green)">🏃 Running (Treadmills)</span>
+        <span style="--c:var(--cyan)">🚴 Cycling</span>
+        <span style="--c:var(--green)">🏋️ Strength Training</span>
+        <span style="--c:#ffd000">💪 Dumbbells &amp; Free Weights</span>
+        <span style="--c:#8a7dff">⚙️ Weight Machines</span>
+        <span style="--c:var(--cyan)">🧘 Stretching &amp; Mobility</span>
+        <span style="--c:var(--pink)">🎯 Personal Coaching</span>
+      </div>
+
+      <!-- OUR WEBSITE BUTTON (change the link in WEBSITE_URL in the script) -->
+      <a class="webtile" id="webLink" href="#" target="_blank" rel="noopener">
+        <span class="globe">🌐</span>
+        <span><b>Our Website</b><small>Fit Nation Gym, Tarnol · opens in Chrome</small></span>
+        <span class="arr">›</span>
+      </a>
+    </section>
+
+    <!-- RIGHT: TIMINGS, LOCATION, OWNER -->
+    <aside class="side">
+
+      <section class="card t">
+        <h2><span class="ico">⏰</span>Gym Timings</h2>
+        <!-- EDIT TIMINGS HERE -->
+        <div class="row"><div>Saturday – Thursday<small>🌅 Morning &amp; 🌙 Evening shifts</small><small><b>5:30 AM – 2:30 AM</b></small></div><span class="badge open">OPEN</span></div>
+        <div class="row"><div>Friday<small>Weekly rest day</small></div><span class="badge closed">CLOSED</span></div>
+      </section>
+
+      <section class="card l">
+        <h2><span class="ico">📍</span>Location</h2>
+        <a class="addr maplink" id="mapCard" href="#" target="_blank" rel="noopener" aria-label="Open Fit Nation Gym in Google Maps">
+          <span class="pin">📍</span>
+          <div><b>Fit Nation Gym</b> · Ladies &amp; Gents<br>Tarnol, Islamabad<br>
+          <!-- REPLACE WITH EXACT PLAZA / ROAD NAME -->
+          <span style="color:var(--muted)">[Plaza Name], [Road Name]<br>Near: [Landmark]</span></div>
+        </a>
+        <a class="btn maps block" id="mapBtn" href="#" target="_blank" rel="noopener" style="margin-top:12px;margin-bottom:8px">🗺️ Open in Google Maps</a>
+        <a class="btn dir block" id="dirBtn" href="#" target="_blank" rel="noopener">🧭 Get Directions</a>
+      </section>
+
+      <section class="card o">
+        <h2><span class="ico">👤</span>Owner &amp; Contact</h2>
+        <div class="owner"><div class="av">M</div><div><b>Muhammad Naeem</b><span>Owner, Fit Nation Gym</span></div></div>
+        <a class="btn call block callLink" href="#">📞 Call Now: <span class="num">+92 3XX-XXXXXXX</span></a>
+        <a class="btn wa block waLink" href="#">💬 WhatsApp Now</a>
+      </section>
+
+    </aside>
+  </main>
+  <footer>© Fit Nation Gym, Tarnol · Ladies &amp; Gents · Owner: Muhammad Naeem</footer>
+</div>
+
+<a class="fab waLink" href="#" aria-label="Chat on WhatsApp">💬<span>Chat with us</span></a>
+<div class="toast" id="toast"></div>
+
+<!-- Mobile quick bar -->
+<div class="bar">
+  <a class="btn call callLink" href="#">📞 Call</a>
+  <a class="btn wa waLink" href="#">💬 WhatsApp</a>
+</div>
+
+<!-- ================= MODAL ================= -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Zone details">
+  <div class="box" id="box">
+    <button class="x" id="close" aria-label="Close">✕</button>
+    <img id="mImg" src="" alt="">
+    <div class="thumbs" id="mThumbs"></div>
+    <div class="mb">
+      <h3 id="mTitle"></h3><p id="mDesc"></p><ul id="mList"></ul>
+      <div class="acts"><a class="btn call callLink" href="#">📞 Call Now</a><a class="btn wa waLink" href="#">💬 Ask on WhatsApp</a></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let lang = 'en';
+
+/* ========== EDIT MUHAMMAD NAEEM'S PHONE NUMBER HERE ==========
+   Digits only with country code (Pakistan = 92, no leading 0). Example: "923001234567" */
+const NAEEM_PHONE_DIGITS  = "923153588144";      // 0315 3588144 with country code (digits only)
+const NAEEM_PHONE_DISPLAY = "+92 315 3588144"; // how it is shown on the page
+const WA_MESSAGE = "Hi Muhammad Naeem, I want to know about Fit Nation Gym, Tarnol.";
+
+document.querySelectorAll('.callLink').forEach(a => a.href = "tel:+" + NAEEM_PHONE_DIGITS);
+document.querySelectorAll('.waLink').forEach(a => a.href = "https://wa.me/" + NAEEM_PHONE_DIGITS + "?text=" + encodeURIComponent(WA_MESSAGE));
+document.querySelectorAll('.num').forEach(n => n.textContent = NAEEM_PHONE_DISPLAY);
+
+/* ========== DIRECT CALL & DIRECT WHATSAPP ========== */
+const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const toast = msg => { const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3200); };
+
+/* Opens a link on the whole phone (not just inside a small preview frame) */
+const go = url => { try { window.top.location.href = url; } catch(err) { window.location.href = url; } };
+const copyNum = () => { try { navigator.clipboard.writeText(NAEEM_PHONE_DISPLAY); } catch(err) {} };
+
+/* CALL: phone dialer opens with the number ready. Computer: number is copied. */
+document.querySelectorAll('.callLink').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  if (!isMobile) { copyNum(); toast(lang === 'ur' ? '📞 نمبر کاپی ہو گیا: ' + NAEEM_PHONE_DISPLAY : '📞 Number copied: ' + NAEEM_PHONE_DISPLAY); return; }
+  go('tel:+' + NAEEM_PHONE_DIGITS);
+  setTimeout(() => { if (!document.hidden) { copyNum(); toast(lang === 'ur' ? '📞 ' + NAEEM_PHONE_DISPLAY + ' (کاپی ہو گیا) - اسے فون ڈائلر میں پیسٹ کریں' : '📞 ' + NAEEM_PHONE_DISPLAY + ' (copied) - paste it in your phone dialer'); } }, 1500);
+}));
+
+/* WHATSAPP: opens the WhatsApp app directly with Muhammad Naeem's number. Never a website on phones. */
+const waText = encodeURIComponent(WA_MESSAGE);
+document.querySelectorAll('.waLink').forEach(a => {
+  if (!isMobile) { a.target = '_blank'; a.rel = 'noopener'; }
+  a.addEventListener('click', e => {
+    if (!isMobile) return;
+    e.preventDefault();
+    go('whatsapp://send?phone=' + NAEEM_PHONE_DIGITS + '&text=' + waText);
+    setTimeout(() => {
+      if (document.hidden) return;
+      copyNum(); toast(lang === 'ur' ? '💬 ' + NAEEM_PHONE_DISPLAY + ' (کاپی ہو گیا) - اسے واٹس ایپ میں پیسٹ کریں' : '💬 ' + NAEEM_PHONE_DISPLAY + ' (copied) - paste it in WhatsApp');
+      setTimeout(() => go('https://wa.me/' + NAEEM_PHONE_DIGITS + '?text=' + waText), 1800);
+    }, 1500);
+  });
+});
+
+/* Animated title */
+const title = document.getElementById('title'); let d = 0;
+[["FIT","g1"],["NATION","g1"],["GYM,","g2"],["TARNOL",""]].forEach(([w, cls]) => {
+  const s = document.createElement('span'); s.className = 'w ' + cls;
+  [...w].forEach(ch => { const c = document.createElement('span'); c.className = 'c'; c.textContent = ch; c.style.animationDelay = (d += .05) + 's'; s.appendChild(c); });
+  title.appendChild(s);
+});
+
+/* Live status: open 5:30 AM - 2:30 AM, closed on Friday (the night after Thursday still counts as open) */
+(function(){
+  const n = new Date(), h = n.getHours() + n.getMinutes() / 60;
+  const day = h < 2.5 ? (n.getDay() + 6) % 7 : n.getDay();   // after midnight belongs to the previous day
+  const open = day !== 5 && (h >= 5.5 || h < 2.5);
+  document.getElementById('liveTxt').textContent = open ? "We're OPEN now" : (day === 5 ? "Closed today (Friday)" : "Closed right now");
+  if (!open) document.getElementById('livePill').classList.add('off');
+})();
+
+/* ========== GOOGLE MAPS ==========
+   Best: open your gym on Google Maps, tap Share, copy the link, and paste it in MAPS_LINK below. */
+const MAPS_LINK = "https://www.google.com/maps?ftid=0x38df9700327c95eb:0x43c8d8a63acd89c9"; // your gym place on Google Maps
+const q = encodeURIComponent("Fit Nation Gym, Tarnol, Islamabad, Pakistan");
+const mapsUrl = MAPS_LINK || "https://www.google.com/maps/search/?api=1&query=" + q;
+const dirUrl  = "https://www.google.com/maps/dir/?api=1&destination=33.6515625,72.9078125"; // exact gym pin
+document.getElementById('mapCard').href = mapsUrl;
+document.getElementById('mapBtn').href = mapsUrl;
+document.getElementById('dirBtn').href = dirUrl;
+
+/* ========== GYM ILLUSTRATIONS (always visible, even offline; real photos show on top 
