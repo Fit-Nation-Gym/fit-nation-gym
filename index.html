@@ -733,6 +733,7 @@ const NAEEM_PHONE_DIGITS  = "923153588144";      // 0315 3588144 with country co
 const NAEEM_PHONE_DISPLAY = "+92 315 3588144"; // how it is shown on the page
 const WA_MESSAGE = "Hi Muhammad Naeem, I want to know about Fit Nation Gym, Tarnol.";
 
+
 document.querySelectorAll('.callLink').forEach(a => a.href = "tel:+" + NAEEM_PHONE_DIGITS);
 document.querySelectorAll('.waLink').forEach(a => a.href = "https://wa.me/" + NAEEM_PHONE_DIGITS + "?text=" + encodeURIComponent(WA_MESSAGE));
 document.querySelectorAll('.num').forEach(n => n.textContent = NAEEM_PHONE_DISPLAY);
