@@ -328,6 +328,16 @@ html[dir=rtl] .hero{padding-top:56px}
 <script>
 let lang = 'en';
 
+  document.getElementById('langBtn').addEventListener('click', () => {
+const html = document.documentElement;
+if (html.lang === 'ur') {
+html.lang = 'en';
+​html.dir = 'ltr';
+} else {
+html.lang = 'ur';
+html.dir = 'rtl';
+}
+})
 /* ========== EDIT MUHAMMAD NAEEM'S PHONE NUMBER HERE ==========
    Digits only with country code (Pakistan = 92, no leading 0). Example: "923001234567" */
 const NAEEM_PHONE_DIGITS  = 923153588142;      // 0315 3588142 with country code (digits only)
